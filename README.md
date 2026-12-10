@@ -1,4 +1,8 @@
 # Easinteraction For Cadence(WIP)
+
+> [!WARNING]
+> This project has been archived and is no longer maintained. Try [onflow/flow-go-sdk](https://github.com/onflow/flow-go-sdk) instead!
+
 [![Contributors][contributors-shield]][contributors-url]
 [![Forks][forks-shield]][forks-url]
 [![Stargazers][stars-shield]][stars-url]
